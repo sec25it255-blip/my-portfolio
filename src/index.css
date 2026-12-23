@@ -1,0 +1,114 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #f15a18;
+  color: #ffffff;
+}
+/* PROJECT TECHNOLOGY TAGS */
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.project-technologies span {
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  color: #cccccc;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.project-technologies span:hover {
+  background: var(--orange);
+  color: white;
+  border-color: var(--orange);
+}
+
+/* PROJECT BUTTONS */
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.project-link {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid var(--orange);
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.project-link:hover {
+  background: var(--orange);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(241, 90, 24, 0.2);
+}
+
+/* ABOUT SKILLS */
+.about-skills {
+  margin: 28px 0;
+}
+
+.about-skills h3 {
+  color: var(--white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.about-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.about-skill-tags span {
+  padding: 9px 15px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.about-skill-tags span:hover {
+  background: var(--orange);
+  color: white;
+  border-color: var(--orange);
+  transform: translateY(-3px);
+}
